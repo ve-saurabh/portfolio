@@ -9,14 +9,14 @@ import photobookStoreCover from '../assets/images/projects/photobook-store-cover
 import aromatherapyStoreCover from '../assets/images/projects/aromatherapy-store-cover.svg';
 
 export const site = {
-  name: 'Saurabh Varma',
+  name: 'Saurabh Verma',
   initials: 'SV',
   role: 'Shopify Developer',
   availability: 'Available for freelance projects',
   // Put a PDF in public/ (e.g. public/resume.pdf) and set '/resume.pdf' to show "Download resume".
   resumeUrl: '',
   metaDescription:
-    'Saurabh Varma builds Shopify themes, custom storefronts and integrations in Liquid and JavaScript.',
+    'Saurabh Verma builds Shopify themes, custom storefronts and integrations in Liquid and JavaScript.',
 };
 
 export const navSections = [

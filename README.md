@@ -1,4 +1,4 @@
-# Saurabh Varma — Portfolio (React)
+# Saurabh Verma — Portfolio (React)
 
 A React + Vite port of the Django portfolio in the parent folder. It has the same design, content, URLs and interactions, built as a static site you can deploy to Vercel or Netlify. The Django project is unchanged and still runs on its own.
 
