@@ -1,0 +1,28 @@
+/* Project list and detail pages (from portfolio/static/portfolio/css/portfolio.css). */
+
+.pager{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:40px;color:var(--muted);font-size:15px}
+
+.back{display:inline-flex;align-items:center;gap:8px;margin-bottom:28px;font-weight:600;text-decoration:none;color:var(--accent)}
+.back .ic{width:18px;height:18px;transition:transform .25s}
+.back:hover .ic{transform:translateX(-4px)}
+
+.cover{display:block;width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line);margin-bottom:28px}
+
+.detail{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+.detail--facts-only{grid-template-columns:minmax(0,560px)}
+.detail .card{padding:28px}
+.prose{font-size:17px}
+.prose p{margin:0 0 16px;color:var(--muted)}
+.prose p:last-child{margin-bottom:0}
+.prose h3{margin:0 0 18px;font-size:22px}
+.prose p + h3{margin-top:28px}
+.highlights{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.highlights li{position:relative;padding-left:26px;display:grid;gap:4px}
+.highlights li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.highlights strong{font-weight:600}
+.highlights span{color:var(--muted);font-size:16px}
+.facts{gap:22px}
+.facts h4{margin:0 0 6px;font:600 13px Figtree,sans-serif;color:var(--muted);letter-spacing:.02em}
+.facts p{margin:0}
+.facts .chips{margin-top:4px}
+@media (max-width:900px){.detail{grid-template-columns:1fr}}

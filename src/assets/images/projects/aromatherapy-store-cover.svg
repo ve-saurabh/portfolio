@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2000" viewBox="0 0 1200 2000" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3ebe1"/><stop offset="1" stop-color="#c9d8c6"/></linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd9cd"/><stop offset=".5" stop-color="#f4f7f3"/><stop offset="1" stop-color="#b9c7b6"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9772f"/><stop offset=".5" stop-color="#e0a456"/><stop offset="1" stop-color="#a4682a"/></linearGradient>
+    <radialGradient id="flame" cx=".5" cy=".6" r=".5"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f2b24a"/></radialGradient>
+  </defs>
+  <rect width="1200" height="2000" fill="#f7f8f4"/>
+
+  <!-- promo bar -->
+  <rect width="1200" height="40" fill="#dfe8dc"/>
+  <rect x="500" y="15" width="200" height="10" rx="5" fill="#3d5a45" opacity=".7"/>
+
+  <!-- header: centred logo -->
+  <rect y="40" width="1200" height="100" fill="#f7f8f4"/>
+  <g fill="#3d5a45"><rect x="60" y="85" width="64" height="10" rx="5"/><rect x="144" y="85" width="52" height="10" rx="5"/><rect x="216" y="85" width="70" height="10" rx="5"/></g>
+  <path d="M600 66 q-22 22 0 48 q22 -26 0 -48z" fill="#7fa27f"/>
+  <path d="M600 72 v40" stroke="#f7f8f4" stroke-width="3"/>
+  <rect x="540" y="118" width="120" height="10" rx="5" fill="#3d5a45"/>
+  <circle cx="1010" cy="90" r="11" fill="none" stroke="#3d5a45" stroke-width="3"/>
+  <circle cx="1060" cy="84" r="8" fill="none" stroke="#3d5a45" stroke-width="3"/><path d="M1046 104 a14 10 0 0 1 28 0" stroke="#3d5a45" stroke-width="3" fill="none"/>
+  <path d="M1098 80 h26 l-3 20 h-20 z" fill="none" stroke="#3d5a45" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- hero: image left, text right -->
+  <rect x="40" y="160" width="1120" height="600" rx="32" fill="url(#hero)"/>
+  <!-- leaves -->
+  <g fill="#9bbb98" opacity=".8">
+    <path d="M120 700 q40 -200 160 -300 q-20 180 -160 300z"/>
+    <path d="M140 720 q120 -120 260 -140 q-100 120 -260 140z" fill="#7fa27f"/>
+  </g>
+  <path d="M120 700 q60 -150 160 -300" stroke="#5f845f" stroke-width="3" fill="none"/>
+  <!-- reed diffuser -->
+  <g stroke="#8a6d4b" stroke-width="5" stroke-linecap="round">
+    <line x1="330" y1="470" x2="270" y2="250"/><line x1="340" y1="470" x2="330" y2="220"/><line x1="350" y1="470" x2="400" y2="240"/><line x1="345" y1="470" x2="440" y2="290"/>
+  </g>
+  <rect x="318" y="460" width="50" height="40" rx="6" fill="#3d5a45"/>
+  <path d="M270 520 q0 -30 30 -30 h86 q30 0 30 30 v150 q0 26 -26 26 h-94 q-26 0 -26 -26z" fill="url(#jar)" stroke="#a9bba6" stroke-width="2"/>
+  <rect x="290" y="580" width="106" height="64" rx="6" fill="#fffdf7"/>
+  <rect x="306" y="598" width="74" height="10" rx="5" fill="#3d5a45"/><rect x="316" y="618" width="54" height="8" rx="4" fill="#9bb09a"/>
+  <!-- candle -->
+  <ellipse cx="510" cy="695" rx="70" ry="12" fill="#000" opacity=".08"/>
+  <rect x="450" y="590" width="120" height="104" rx="14" fill="#f4ede2"/>
+  <ellipse cx="510" cy="592" rx="60" ry="12" fill="#e8dcc8"/>
+  <line x1="510" y1="592" x2="510" y2="570" stroke="#3a2e22" stroke-width="3"/>
+  <path d="M510 534 q-14 22 0 38 q14 -16 0 -38z" fill="url(#flame)"/>
+  <rect x="470" y="626" width="80" height="34" rx="4" fill="#3d5a45"/>
+
+  <text x="660" y="330" font-family="Georgia,serif" font-size="56" font-style="italic" fill="#2f4535">Calm, bottled.</text>
+  <text x="660" y="392" font-size="24" fill="#4f6656">Botanical blends, reed diffusers and</text>
+  <text x="660" y="424" font-size="24" fill="#4f6656">candles for slower evenings.</text>
+  <rect x="660" y="472" width="210" height="58" rx="10" fill="#3d5a45"/><text x="765" y="508" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Explore blends</text>
+  <text x="900" y="508" font-size="20" font-weight="600" fill="#3d5a45" text-decoration="underline">Gift sets</text>
+  <g fill="#3d5a45" opacity=".35"><circle cx="680" cy="600" r="5"/><circle cx="700" cy="600" r="5"/><circle cx="720" cy="600" r="5" opacity=".4"/></g>
+
+  <!-- shop by mood -->
+  <text x="80" y="860" font-family="Georgia,serif" font-size="38" fill="#2f4535">Shop by mood</text>
+  <g font-size="20" font-weight="600" fill="#2f4535" text-anchor="middle">
+    <circle cx="170" cy="980" r="90" fill="#e4ece2"/><path d="M140 990 q30 -60 60 0 q-30 20 -60 0z" fill="#7fa27f"/><text x="170" y="1110">Unwind</text>
+    <circle cx="430" cy="980" r="90" fill="#f3ead8"/><circle cx="430" cy="975" r="30" fill="#e0a456"/><text x="430" y="1110">Uplift</text>
+    <circle cx="690" cy="980" r="90" fill="#e6e3f0"/><path d="M670 950 a34 34 0 1 0 40 44 a28 28 0 1 1 -40 -44z" fill="#8f86b8"/><text x="690" y="1110">Sleep</text>
+    <circle cx="950" cy="980" r="90" fill="#dde9ea"/><path d="M920 1000 l30 -50 l30 50 z" fill="#6a9ea3"/><text x="950" y="1110">Breathe</text>
+  </g>
+
+  <!-- products -->
+  <text x="80" y="1210" font-family="Georgia,serif" font-size="38" fill="#2f4535">Customer favourites</text>
+  <g>
+    <rect x="80" y="1240" width="240" height="250" rx="14" fill="#fff" stroke="#e3e8e0"/>
+    <rect x="182" y="1300" width="36" height="120" rx="18" fill="url(#amber)"/><rect x="186" y="1280" width="28" height="26" rx="6" fill="#3d5a45"/>
+    <rect x="80" y="1506" width="170" height="14" rx="7" fill="#2f4535"/><rect x="80" y="1532" width="60" height="12" rx="6" fill="#7fa27f"/>
+  </g>
+  <g>
+    <rect x="350" y="1240" width="240" height="250" rx="14" fill="#fff" stroke="#e3e8e0"/>
+    <rect x="420" y="1330" width="100" height="100" rx="14" fill="#f4ede2"/><ellipse cx="470" cy="1332" rx="50" ry="10" fill="#e8dcc8"/><rect x="438" y="1360" width="64" height="30" rx="4" fill="#8f86b8"/>
+    <rect x="350" y="1506" width="150" height="14" rx="7" fill="#2f4535"/><rect x="350" y="1532" width="60" height="12" rx="6" fill="#7fa27f"/>
+  </g>
+  <g>
+    <rect x="620" y="1240" width="240" height="250" rx="14" fill="#fff" stroke="#e3e8e0"/>
+    <g stroke="#8a6d4b" stroke-width="4" stroke-linecap="round"><line x1="735" y1="1350" x2="705" y2="1270"/><line x1="742" y1="1350" x2="760" y2="1266"/></g>
+    <path d="M700 1370 q0 -20 20 -20 h40 q20 0 20 20 v50 q0 14 -14 14 h-52 q-14 0 -14 -14z" fill="url(#jar)" stroke="#a9bba6"/>
+    <rect x="620" y="1506" width="180" height="14" rx="7" fill="#2f4535"/><rect x="620" y="1532" width="60" height="12" rx="6" fill="#7fa27f"/>
+  </g>
+  <g>
+    <rect x="890" y="1240" width="240" height="250" rx="14" fill="#fff" stroke="#e3e8e0"/>
+    <rect x="950" y="1320" width="120" height="110" rx="12" fill="#dfe8dc"/><rect x="964" y="1300" width="92" height="24" rx="6" fill="#3d5a45"/>
+    <path d="M1010 1330 v90 M970 1375 h80" stroke="#c9a86a" stroke-width="6"/>
+    <rect x="890" y="1506" width="130" height="14" rx="7" fill="#2f4535"/><rect x="890" y="1532" width="60" height="12" rx="6" fill="#7fa27f"/>
+  </g>
+
+  <!-- blend builder -->
+  <rect x="80" y="1600" width="1040" height="230" rx="24" fill="#e4ece2"/>
+  <text x="130" y="1670" font-family="Georgia,serif" font-size="34" fill="#2f4535">Build your own blend</text>
+  <rect x="130" y="1692" width="340" height="12" rx="6" fill="#9bb09a"/>
+  <g>
+    <rect x="130" y="1736" width="200" height="60" rx="12" fill="#fff"/><circle cx="160" cy="1766" r="12" fill="#7fa27f"/><rect x="184" y="1760" width="120" height="12" rx="6" fill="#2f4535"/>
+    <text x="352" y="1776" font-size="28" fill="#2f4535">+</text>
+    <rect x="380" y="1736" width="200" height="60" rx="12" fill="#fff"/><circle cx="410" cy="1766" r="12" fill="#e0a456"/><rect x="434" y="1760" width="110" height="12" rx="6" fill="#2f4535"/>
+    <text x="602" y="1776" font-size="28" fill="#2f4535">+</text>
+    <rect x="630" y="1736" width="200" height="60" rx="12" fill="none" stroke="#9bb09a" stroke-width="2" stroke-dasharray="8 6"/><rect x="680" y="1760" width="100" height="12" rx="6" fill="#9bb09a"/>
+  </g>
+  <rect x="900" y="1736" width="180" height="60" rx="10" fill="#3d5a45"/><rect x="940" y="1760" width="100" height="12" rx="6" fill="#fff"/>
+
+  <!-- footer -->
+  <rect y="1880" width="1200" height="120" fill="#2f4535"/>
+  <path d="M100 1916 q-14 14 0 30 q14 -16 0 -30z" fill="#9bbb98"/>
+  <rect x="124" y="1926" width="100" height="10" rx="5" fill="#dfe8dc"/>
+  <g fill="#7f9a86"><rect x="700" y="1926" width="80" height="10" rx="5"/><rect x="820" y="1926" width="70" height="10" rx="5"/><rect x="930" y="1926" width="90" height="10" rx="5"/></g>
+</svg>

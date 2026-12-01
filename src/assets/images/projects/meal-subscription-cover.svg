@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2000" viewBox="0 0 1200 2000" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6efe3"/><stop offset="1" stop-color="#eadfcb"/></linearGradient>
+    <radialGradient id="bowl" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e2d6"/></radialGradient>
+  </defs>
+  <rect width="1200" height="2000" fill="#fbf8f2"/>
+
+  <!-- announcement bar -->
+  <rect width="1200" height="44" fill="#7fae7a"/>
+  <rect x="470" y="17" width="260" height="10" rx="5" fill="#ffffff" opacity=".85"/>
+
+  <!-- header -->
+  <rect y="44" width="1200" height="92" fill="#fbf8f2"/>
+  <circle cx="86" cy="90" r="22" fill="#e0785a"/>
+  <path d="M74 92 q12 14 24 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="120" y="80" width="120" height="20" rx="10" fill="#2b2b2b"/>
+  <rect x="640" y="84" width="90" height="12" rx="6" fill="#4a4a4a"/>
+  <rect x="756" y="84" width="130" height="12" rx="6" fill="#4a4a4a"/>
+  <rect x="912" y="84" width="70" height="12" rx="6" fill="#4a4a4a"/>
+  <rect x="1012" y="72" width="110" height="36" rx="18" fill="#e0785a"/>
+  <rect x="1040" y="86" width="54" height="8" rx="4" fill="#fff"/>
+
+  <!-- hero -->
+  <rect y="136" width="1200" height="620" fill="url(#hero)"/>
+  <text x="80" y="300" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#2f4a2c">Weekly meals,</text>
+  <text x="80" y="366" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#2f4a2c">planned in minutes</text>
+  <text x="80" y="440" font-size="24" fill="#5b5b52">Fresh, balanced menus for childcare teams —</text>
+  <text x="80" y="474" font-size="24" fill="#5b5b52">choose, schedule and track every delivery.</text>
+  <rect x="80" y="530" width="230" height="62" rx="31" fill="#2f4a2c"/>
+  <text x="195" y="569" font-size="22" font-weight="600" fill="#fff" text-anchor="middle">See this week</text>
+  <rect x="330" y="530" width="200" height="62" rx="31" fill="none" stroke="#2f4a2c" stroke-width="2"/>
+  <text x="430" y="569" font-size="22" font-weight="600" fill="#2f4a2c" text-anchor="middle">How it works</text>
+
+  <!-- bowl illustration -->
+  <circle cx="900" cy="440" r="250" fill="#dfe9d6"/>
+  <ellipse cx="900" cy="500" rx="210" ry="70" fill="#c9b79c" opacity=".5"/>
+  <path d="M700 440 a200 170 0 0 0 400 0 z" fill="url(#bowl)" stroke="#d8cfbf" stroke-width="3"/>
+  <ellipse cx="900" cy="440" rx="200" ry="44" fill="#f3e3c3"/>
+  <circle cx="830" cy="430" r="34" fill="#f2b84b"/>
+  <circle cx="900" cy="420" r="30" fill="#7fae7a"/>
+  <circle cx="960" cy="436" r="28" fill="#e0785a"/>
+  <circle cx="870" cy="446" r="22" fill="#a5c98d"/>
+  <circle cx="1010" cy="428" r="18" fill="#f2b84b"/>
+  <path d="M1050 300 l60 -110" stroke="#b8a88c" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="1040" cy="318" rx="26" ry="16" fill="#b8a88c" transform="rotate(-60 1040 318)"/>
+  <rect x="690" y="610" width="190" height="84" rx="16" fill="#fff"/>
+  <circle cx="730" cy="652" r="20" fill="#7fae7a"/>
+  <path d="M720 652 l7 8 l14 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="762" y="636" width="96" height="12" rx="6" fill="#2b2b2b"/>
+  <rect x="762" y="658" width="70" height="10" rx="5" fill="#b0aa9c"/>
+
+  <!-- how it works -->
+  <text x="600" y="860" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#2f4a2c" text-anchor="middle">How it works</text>
+  <g>
+    <rect x="80" y="910" width="320" height="250" rx="24" fill="#fff" stroke="#ece5d8"/>
+    <circle cx="140" cy="970" r="30" fill="#f2b84b"/><text x="140" y="980" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <rect x="110" y="1030" width="200" height="18" rx="9" fill="#2b2b2b"/>
+    <rect x="110" y="1066" width="250" height="12" rx="6" fill="#c9c3b5"/>
+    <rect x="110" y="1090" width="210" height="12" rx="6" fill="#c9c3b5"/>
+  </g>
+  <g>
+    <rect x="440" y="910" width="320" height="250" rx="24" fill="#fff" stroke="#ece5d8"/>
+    <circle cx="500" cy="970" r="30" fill="#7fae7a"/><text x="500" y="980" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <rect x="470" y="1030" width="180" height="18" rx="9" fill="#2b2b2b"/>
+    <rect x="470" y="1066" width="250" height="12" rx="6" fill="#c9c3b5"/>
+    <rect x="470" y="1090" width="190" height="12" rx="6" fill="#c9c3b5"/>
+  </g>
+  <g>
+    <rect x="800" y="910" width="320" height="250" rx="24" fill="#fff" stroke="#ece5d8"/>
+    <circle cx="860" cy="970" r="30" fill="#e0785a"/><text x="860" y="980" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <rect x="830" y="1030" width="210" height="18" rx="9" fill="#2b2b2b"/>
+    <rect x="830" y="1066" width="250" height="12" rx="6" fill="#c9c3b5"/>
+    <rect x="830" y="1090" width="170" height="12" rx="6" fill="#c9c3b5"/>
+  </g>
+
+  <!-- dashboard -->
+  <rect x="80" y="1230" width="1040" height="520" rx="28" fill="#2f4a2c"/>
+  <text x="130" y="1300" font-size="30" font-weight="700" fill="#fff">Your week</text>
+  <rect x="900" y="1270" width="170" height="44" rx="22" fill="#f2b84b"/>
+  <rect x="930" y="1286" width="110" height="12" rx="6" fill="#2f4a2c"/>
+  <g font-size="18" font-weight="600" fill="#cfe0c6">
+    <text x="130" y="1360">MON</text><text x="324" y="1360">TUE</text><text x="518" y="1360">WED</text><text x="712" y="1360">THU</text><text x="906" y="1360">FRI</text>
+  </g>
+  <g>
+    <rect x="130" y="1380" width="174" height="300" rx="18" fill="#fbf8f2"/>
+    <circle cx="217" cy="1450" r="44" fill="#f2b84b"/><circle cx="200" cy="1440" r="14" fill="#e0785a"/>
+    <rect x="150" y="1520" width="130" height="14" rx="7" fill="#2b2b2b"/><rect x="150" y="1546" width="96" height="10" rx="5" fill="#b0aa9c"/>
+    <rect x="150" y="1620" width="134" height="38" rx="19" fill="#7fae7a"/><path d="M200 1639 l8 8 l16 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="324" y="1380" width="174" height="300" rx="18" fill="#fbf8f2"/>
+    <circle cx="411" cy="1450" r="44" fill="#a5c98d"/><circle cx="430" cy="1440" r="14" fill="#7fae7a"/>
+    <rect x="344" y="1520" width="120" height="14" rx="7" fill="#2b2b2b"/><rect x="344" y="1546" width="110" height="10" rx="5" fill="#b0aa9c"/>
+    <rect x="344" y="1620" width="134" height="38" rx="19" fill="#7fae7a"/><path d="M394 1639 l8 8 l16 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="518" y="1380" width="174" height="300" rx="18" fill="#fbf8f2"/>
+    <circle cx="605" cy="1450" r="44" fill="#e0785a"/><circle cx="590" cy="1462" r="14" fill="#f2b84b"/>
+    <rect x="538" y="1520" width="134" height="14" rx="7" fill="#2b2b2b"/><rect x="538" y="1546" width="90" height="10" rx="5" fill="#b0aa9c"/>
+    <rect x="538" y="1620" width="134" height="38" rx="19" fill="none" stroke="#7fae7a" stroke-width="2"/><rect x="575" y="1634" width="60" height="10" rx="5" fill="#7fae7a"/>
+  </g>
+  <g>
+    <rect x="712" y="1380" width="174" height="300" rx="18" fill="#fbf8f2"/>
+    <circle cx="799" cy="1450" r="44" fill="#f3e3c3"/><circle cx="810" cy="1440" r="16" fill="#a5c98d"/>
+    <rect x="732" y="1520" width="110" height="14" rx="7" fill="#2b2b2b"/><rect x="732" y="1546" width="120" height="10" rx="5" fill="#b0aa9c"/>
+    <rect x="732" y="1620" width="134" height="38" rx="19" fill="#7fae7a"/><path d="M782 1639 l8 8 l16 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="906" y="1380" width="174" height="300" rx="18" fill="#fbf8f2" opacity=".55"/>
+    <rect x="926" y="1520" width="120" height="14" rx="7" fill="#9a958a"/><rect x="926" y="1546" width="80" height="10" rx="5" fill="#b0aa9c"/>
+    <circle cx="993" cy="1450" r="44" fill="none" stroke="#9a958a" stroke-width="3" stroke-dasharray="8 8"/>
+    <path d="M993 1432 v36 M975 1450 h36" stroke="#9a958a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- footer -->
+  <rect y="1810" width="1200" height="190" fill="#2b2b2b"/>
+  <circle cx="106" cy="1870" r="20" fill="#e0785a"/>
+  <rect x="140" y="1860" width="110" height="18" rx="9" fill="#fbf8f2"/>
+  <rect x="80" y="1920" width="260" height="10" rx="5" fill="#6b6b6b"/>
+  <rect x="700" y="1860" width="90" height="10" rx="5" fill="#8a8a8a"/><rect x="700" y="1886" width="70" height="10" rx="5" fill="#6b6b6b"/><rect x="700" y="1912" width="80" height="10" rx="5" fill="#6b6b6b"/>
+  <rect x="900" y="1860" width="90" height="10" rx="5" fill="#8a8a8a"/><rect x="900" y="1886" width="60" height="10" rx="5" fill="#6b6b6b"/><rect x="900" y="1912" width="84" height="10" rx="5" fill="#6b6b6b"/>
+</svg>

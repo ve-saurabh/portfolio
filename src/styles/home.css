@@ -1,0 +1,11 @@
+/* Home page additions on top of global.css (from core/static/core/css/core.css). */
+
+/* Several experience entries stack in the timeline column. */
+.tl-list{display:grid;gap:56px}
+
+/* "See all projects" link under the Work bento (shown when there are more). */
+.more-work{margin:32px 0 0}
+
+/* About: portrait photo in place of the initials placeholder. */
+.portrait--img{display:block;overflow:hidden}
+.portrait--img img{display:block;width:100%;height:100%;object-fit:cover}
