@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
 import Icon from './Icon';
 import useMagnetic from '../hooks/useMagnetic';
@@ -64,6 +65,104 @@ function useActiveSection(pathname) {
   return null;
 }
 
+/*
+ * Mobile menu (below 900px, where the inline nav is hidden): a drawer that
+ * slides in from the right. Rendered into <body> because the sticky header's
+ * backdrop-filter would otherwise trap position:fixed inside the header.
+ * Closes on link tap, overlay tap, Esc, or when the screen grows past 900px.
+ */
+function MobileMenu({ active, pathname }) {
+  const [open, setOpen] = useState(false);
+  const btnRef = useRef(null);
+  const panelRef = useRef(null);
+  const closeRef = useRef(null);
+
+  const close = useCallback((restoreFocus = true) => {
+    document.documentElement.classList.remove('mm-lock'); // unlock first so hash links can scroll
+    setOpen(false);
+    if (restoreFocus) btnRef.current?.focus();
+  }, []);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    document.documentElement.classList.add('mm-lock');
+    const raf = requestAnimationFrame(() => closeRef.current?.focus()); // after the drawer becomes visible
+    const onKey = (e) => {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key !== 'Tab') return;
+      const items = panelRef.current.querySelectorAll('a,button');
+      const first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    const mq = matchMedia('(min-width:901px)');
+    const onWide = () => mq.matches && close(false);
+    document.addEventListener('keydown', onKey);
+    mq.addEventListener('change', onWide);
+    return () => {
+      cancelAnimationFrame(raf);
+      document.removeEventListener('keydown', onKey);
+      mq.removeEventListener('change', onWide);
+      document.documentElement.classList.remove('mm-lock');
+    };
+  }, [open, close]);
+
+  return (
+    <>
+      <button
+        ref={btnRef}
+        className="icon-btn menu-btn"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded={open}
+        aria-controls="mobile-menu"
+        onClick={() => setOpen(true)}
+      >
+        <Icon name="menu" />
+      </button>
+      {createPortal(
+        <>
+          <div className={`mm-overlay${open ? ' open' : ''}`} onClick={() => close()} aria-hidden="true" />
+          <div
+            id="mobile-menu"
+            ref={panelRef}
+            className={`mm${open ? ' open' : ''}`}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu"
+            inert={!open}
+          >
+            <div className="mm-head">
+              <span className="mm-title">Menu</span>
+              <button ref={closeRef} className="icon-btn" type="button" aria-label="Close menu" onClick={() => close()}>
+                <Icon name="close" />
+              </button>
+            </div>
+            <nav className="mm-nav" aria-label="Mobile">
+              {navSections.map(([id, label]) => {
+                const on = active === id;
+                return (
+                  <Link
+                    key={id}
+                    to={`/#${id}`}
+                    className={on ? 'on' : undefined}
+                    aria-current={on && pathname !== '/' ? 'page' : undefined}
+                    onClick={() => close(false)}
+                  >
+                    {label}<Icon name="arrowRight" />
+                  </Link>
+                );
+              })}
+            </nav>
+            <Link className="btn mm-cta" to="/#contact" onClick={() => close(false)}>Let’s talk<Icon name="arrowRight" /></Link>
+          </div>
+        </>,
+        document.body,
+      )}
+    </>
+  );
+}
+
 export default function Navbar() {
   const { pathname } = useLocation();
   const active = useActiveSection(pathname);
@@ -89,6 +188,7 @@ export default function Navbar() {
         <div className="rgt">
           <ThemeToggle />
           <Link className="btn" to="/#contact" ref={talkRef}>Let’s talk</Link>
+          <MobileMenu active={active} pathname={pathname} />
         </div>
       </div>
     </header>

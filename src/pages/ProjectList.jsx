@@ -1,4 +1,5 @@
 import { Link, useSearchParams } from 'react-router-dom';
+import Icon from '../components/Icon';
 import ProjectCard from '../components/ProjectCard';
 import useDocumentMeta from '../hooks/useDocumentMeta';
 import useReveal from '../hooks/useReveal';
@@ -20,6 +21,7 @@ export default function ProjectList() {
   return (
     <section className="sec-surface">
       <div className="wrap">
+        <Link className="back" to="/#work"><Icon name="arrowLeft" />Back to home</Link>
         <div className="sh"><h2>All projects</h2><p>Shopify stores, storefront features and integrations I’ve built.</p></div>
         <div className="bento">
           {shown.length

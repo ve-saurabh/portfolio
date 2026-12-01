@@ -112,6 +112,9 @@ form{background:var(--surface);color:var(--ink);border-radius:16px;padding:24px;
 label{font-size:14px;font-weight:600;display:grid;gap:6px}
 input[type=email],input[type=text],select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
 textarea{resize:vertical;min-height:96px}
+/* No focus outline or tap highlight on form fields while typing. */
+input,select,textarea{-webkit-tap-highlight-color:transparent}
+input:focus,input:focus-visible,select:focus,select:focus-visible,textarea:focus,textarea:focus-visible{outline:none;box-shadow:none;border-color:var(--line)}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .ok{display:none;color:var(--ok);font-weight:600}
 footer{padding:28px 0;font-size:14px;background:var(--navy);color:#9AA6CC;border-top:1px solid rgba(255,255,255,.08)}
@@ -187,6 +190,23 @@ nav a.on{color:var(--ink);box-shadow:0 2px 0 var(--accent)}
 .brand,.rgt .btn{white-space:nowrap}
 .rgt .btn{height:42px;padding-block:0}
 @media (max-width:600px){.bar{gap:12px}.rgt{gap:8px}.rgt .btn{padding-inline:14px;font-size:14px}}
+/* Mobile menu drawer (Navbar.jsx MobileMenu). */
+.icon-btn.menu-btn{display:none}
+.menu-btn .ic,.mm .icon-btn .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media (max-width:900px){.icon-btn.menu-btn{display:grid}.rgt>.btn{display:none}}
+html.mm-lock{overflow:hidden}
+.mm-overlay{position:fixed;inset:0;z-index:40;background:rgba(11,20,55,.45);backdrop-filter:blur(2px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s linear .3s}
+.mm-overlay.open{opacity:1;visibility:visible;transition:opacity .3s,visibility 0s}
+.mm{position:fixed;top:0;right:0;bottom:0;z-index:41;width:min(86vw,340px);display:flex;flex-direction:column;padding:12px 20px calc(24px + env(safe-area-inset-bottom,0px));background:var(--surface);color:var(--ink);border-left:1px solid var(--line);box-shadow:-24px 0 60px -30px rgba(11,20,55,.5);transform:translateX(100%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.8,.3,1),visibility 0s linear .35s}
+.mm.open{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.8,.3,1),visibility 0s}
+.mm-head{display:flex;align-items:center;justify-content:space-between;height:52px;margin-bottom:8px}
+.mm-title{font:600 13px Figtree,sans-serif;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.mm-nav{display:flex;flex-direction:column;margin:0;gap:0;font-size:20px}
+.mm-nav a{display:flex;align-items:center;justify-content:space-between;padding:15px 2px;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none;box-shadow:none}
+.mm-nav a .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.35;transition:opacity .2s,transform .2s}
+.mm-nav a:hover .ic,.mm-nav a.on .ic{opacity:1;transform:translateX(3px)}
+.mm-nav a.on{color:var(--accent);box-shadow:none}
+.mm-cta{margin-top:auto;justify-content:center;height:50px}
 @media (max-width:359px){.brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 .icon-btn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,transform .3s}
 .icon-btn:hover{background:var(--surface);transform:rotate(18deg)}
