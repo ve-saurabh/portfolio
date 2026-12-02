@@ -11,6 +11,13 @@ export const CONTACT_ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT || '';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const TYPE_KEYS = projectTypes.map(([k]) => k);
+const LINK_RE = /https?:\/\/|www\./gi;
+const MAX_LINKS = 2;
+
+/** Minimum time (ms) between the form appearing and a submit; faster is almost always a bot. */
+export const MIN_FILL_MS = 3000;
+
+const countLinks = (s) => (s.match(LINK_RE) || []).length;
 
 /** Returns { field: message } for invalid fields (empty when valid). */
 export function validate({ name, email, projectType, message }) {
@@ -18,10 +25,12 @@ export function validate({ name, email, projectType, message }) {
   const n = name.trim(), e = email.trim();
   if (!n) errors.name = 'This field is required.';
   else if (n.length > 120) errors.name = 'Ensure this value has at most 120 characters.';
+  else if (countLinks(n)) errors.name = 'Please enter your name without links.';
   if (!e) errors.email = 'This field is required.';
   else if (e.length > 254 || !EMAIL_RE.test(e)) errors.email = 'Enter a valid email address.';
   if (!TYPE_KEYS.includes(projectType)) errors.projectType = 'Select a valid choice.';
   if (message.length > 2000) errors.message = 'Ensure this value has at most 2000 characters.';
+  else if (countLinks(message) > MAX_LINKS) errors.message = `Please include at most ${MAX_LINKS} links.`;
   return errors;
 }
 
@@ -43,6 +52,8 @@ export async function sendMessage(values) {
         project_type: typeLabel,
         message: values.message.trim(),
         _subject: `New enquiry from ${name} · ${typeLabel}`.slice(0, 200),
+        // Honeypot, re-checked by the service (Formspree drops submissions where _gotcha is non-empty).
+        _gotcha: values.website || '',
       }),
     });
   } catch {

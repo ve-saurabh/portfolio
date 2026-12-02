@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useContactForm } from '../context/ContactContext';
-import { sendMessage, validate } from '../lib/contact';
+import { MIN_FILL_MS, sendMessage, validate } from '../lib/contact';
 import { contactDetails, contactSection, projectTypes } from '../data/content';
 
 const EMPTY = { name: '', email: '', message: '', website: '' };
@@ -14,6 +14,9 @@ function ContactForm() {
   const [values, setValues] = useState(EMPTY);
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // idle | sending | sent
+  const shownAt = useRef(0);
+
+  useEffect(() => { shownAt.current = Date.now(); }, []);
 
   const set = (field) => (e) => setValues((v) => ({ ...v, [field]: e.target.value }));
 
@@ -28,6 +31,12 @@ function ContactForm() {
       // Honeypot filled: almost certainly a bot. Pretend it worked, send nothing.
       setValues(EMPTY);
       setStatus('sent');
+      return;
+    }
+    if (Date.now() - shownAt.current < MIN_FILL_MS) {
+      // Time trap: submitted faster than a person could fill the form. A real
+      // (very quick) visitor just sees a gentle retry message.
+      setErrors({ form: 'That was quick! Please wait a moment and send again.' });
       return;
     }
     setStatus('sending');
