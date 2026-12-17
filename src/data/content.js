@@ -175,13 +175,18 @@ export const experiences = [
 ];
 
 export const processSection = {
-  title: 'From brief to launch',
-  intro: 'Four steps, so you always know what happens next.',
+  title: 'From idea to live store',
+  intro: 'Eight stages, one storefront. Scroll to watch a Shopify build come together, so you always know what happens next.',
+  /* `label` is the short name in the progress strip; `file` titles the preview window. */
   steps: [
-    { icon: 'search', title: 'Discover and understand', description: 'Review the store, catalogue, customer journeys and business constraints together.' },
-    { icon: 'compass', title: 'Plan and design', description: 'Agree on scope, page priorities and how your team will manage content.' },
-    { icon: 'code', title: 'Develop and optimise', description: 'Build in reusable sections and check performance as features come together.' },
-    { icon: 'rocket', title: 'Test and launch', description: 'Test key shopping flows, review the theme together and hand over editing instructions.' },
+    { icon: 'compass', label: 'Idea', file: 'project-brief.md', title: 'Discovery & Strategy', description: 'Understand the idea, business goals and requirements, then turn them into a clear project plan.', tags: ['Goals', 'Requirements', 'Scope'] },
+    { icon: 'layout', label: 'Design', file: 'home — wireframe', title: 'UI/UX Design', description: 'Wireframes, layout planning and visual design, checked on desktop, tablet and mobile.', tags: ['Wireframes', 'Visual design', 'Responsive'] },
+    { icon: 'code', label: 'Code', file: 'index.html', title: 'Design to Code', description: 'Approved designs become clean, semantic HTML, CSS and JavaScript.', tags: ['HTML', 'CSS', 'JavaScript'] },
+    { icon: 'layers', label: 'Theme', file: 'sections/featured-product.liquid', title: 'Shopify Theme Development', description: 'The build moves into Shopify’s architecture: Liquid, JSON templates, sections, snippets and blocks.', tags: ['Liquid', 'JSON templates', 'Sections'] },
+    { icon: 'plug', label: 'Features', file: 'product-form.js', title: 'Feature Development', description: 'Custom functionality, dynamic sections, interactions and API integrations.', tags: ['Dynamic sections', 'Cart API', 'Integrations'] },
+    { icon: 'check', label: 'Testing', file: 'audit — lighthouse', title: 'Testing & Optimization', description: 'Responsive testing, debugging, performance tuning and QA across the key shopping flows.', tags: ['QA', 'Performance', 'Debugging'] },
+    { icon: 'rocket', label: 'Deploy', file: 'terminal — shopify cli', title: 'Deployment', description: 'Prepare the production theme, publish it and verify everything on the live store.', tags: ['Shopify CLI', 'Publish', 'Verify'] },
+    { icon: 'store', label: 'Live', file: 'yourstore.com', title: 'Final Delivery', description: 'A fully working, optimised storefront, handed over with notes so your team can run it.', tags: ['Live store', 'Handover', 'Support'] },
   ],
 };
 
