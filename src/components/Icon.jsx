@@ -18,7 +18,8 @@ const PATHS = {
       <path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3" />
     </>
   ),
-  arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
+  store: <><path d="M3 9 4.5 4h15L21 9M3 9v11h18V9M3 9h18" /><path d="M9 20v-6h6v6" /></>,
+  arrowRight:<path d="M5 12h14M13 6l6 6-6 6" />,
   arrowLeft: <path d="M19 12H5M11 18l-6-6 6-6" />,
   arrowUp: <path d="M12 19V5M5 12l7-7 7 7" />,
   check: <><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1" /><path d="m9 11 3 3L22 4" /></>,
