@@ -25,7 +25,6 @@ function ThemeToggle() {
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem('theme', next); } catch { /* storage unavailable */ }
     setMode(next);
-    dispatchEvent(new Event('themechange'));
   };
 
   return (
